@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# run_tests.sh — simple test runner wrapper
+# run_tests.sh: simple test runner wrapper
 set -euo pipefail
 REPO_ROOT="$(pwd)"
 # prefer a nested venv

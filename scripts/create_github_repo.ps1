@@ -1,4 +1,4 @@
-# create_github_repo.ps1 — Create and push to GitHub
+# create_github_repo.ps1: Create and push to GitHub
 # Usage (PowerShell): .\scripts\create_github_repo.ps1 -Name "repo-name" -Private:$false
 param(
     [string]$Name = $(Split-Path -Leaf (Get-Location)),
@@ -29,10 +29,10 @@ if (Get-Command gh -ErrorAction SilentlyContinue) {
     $visibilityOpt = if ($Visibility -eq 'private') { '--private' } else { '' }
 
     $createArgs = "repo create $Name $visibilityOpt --source=. --remote=$RemoteName --push"
-    if ($CreateReadme) { $createArgs += ' --description "Plimver scraper — Scrapy & Zyte examples"' }
+    if ($CreateReadme) { $createArgs += ' --description "Plimver scraper: Scrapy & Zyte examples"' }
 
     Write-Host "Running: gh $createArgs"
-    gh repo create $Name $visibilityOpt --source=. --remote=$RemoteName --push --description "Plimver scraper — Scrapy & Zyte examples"
+    gh repo create $Name $visibilityOpt --source=. --remote=$RemoteName --push --description "Plimver scraper: Scrapy & Zyte examples"
     Write-Host "Repository created and pushed via GitHub CLI."
 } else {
     Write-Host "GitHub CLI 'gh' not found.\nTo create the repository manually, run these commands:"
