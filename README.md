@@ -1,4 +1,4 @@
-# Plimver Scraper (Scrapy) — Anti-ban, Smart Extraction & Zyte integration
+# Plimver Scraper (Scrapy): Anti-ban, Smart Extraction & Zyte integration
 
 This repository contains a small Scrapy project scaffold demonstrating:
 - Anti-ban features (rotating User-Agent, random delays, throttling)
@@ -28,7 +28,7 @@ scrapy runspider plimver_scraper/spiders/example_spider.py -a urls="https://http
 ```
 
 3. Zyte Smart Proxy + Scrapy Cloud
-- Sign up to Zyte: https://www.zyte.com/ — they provide a free forever Scrapy Cloud unit
+- Sign up to Zyte: https://www.zyte.com/. They provide a free forever Scrapy Cloud unit
 - Use Smart Proxy Manager to avoid IP ban; set it via environment variables: `ZYTE_SMARTPROXY` or `PROXY` before running scrapers
 - Deploy to Scrapy Cloud: create a Zyte account and push your Scrapy project, then schedule crawls
  - Zyte Smart Proxy and Scrapy Cloud quick tips:
@@ -73,7 +73,7 @@ Example environment for Zyte Smart Proxy (simplified):
 $env:ZYTE_PROXY_URL = "http://user:pass@proxy.zyte.com:8010"
 
 # Option B: Scrapy Cloud API key (if you have it set in .env as `ZYTE_SCRAPY_CLOUD_APIKEY`,
-# our settings will derive a default Zyte proxy URL automatically — this is only a convenience
+# our settings will derive a default Zyte proxy URL automatically; this is only a convenience
 # for local testing and should not be used in production without confirming Zyte's required format):
 $env:ZYTE_SCRAPY_CLOUD_APIKEY = "<your-zyte-key>"
 
@@ -100,14 +100,14 @@ Follow these steps to create a GitHub repository and push this project. There ar
 ```powershell
 # 1. Install GitHub CLI: https://cli.github.com/ and authenticate (gh auth login)
 # 2. Create repo and push
-cd "c:\Users\Kweku Elliot\Desktop\Plimver-Scraping\plimver_scraper"
+cd plimver_scraper
 .\.\scripts\create_github_repo.ps1 -Name "plimver_scraper" -Visibility public
 ```
 
 - Without the CLI (manual):
 
 ```powershell
-cd "c:\Users\Kweku Elliot\Desktop\Plimver-Scraping\plimver_scraper"
+cd plimver_scraper
 git init
 git add -A
 git commit -m "Initial commit"

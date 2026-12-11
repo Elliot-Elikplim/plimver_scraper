@@ -1,4 +1,4 @@
-# run_tests.ps1 — convenience wrapper to run tests locally
+# run_tests.ps1: convenience wrapper to run tests locally
 # Usage: .\scripts\run_tests.ps1
 
 $RepoRoot = (Get-Location).Path

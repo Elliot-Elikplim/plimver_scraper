@@ -1,4 +1,4 @@
-# plimver_scraper settings — tuned for anti-ban and Zyte integration
+# plimver_scraper settings: tuned for anti-ban and Zyte integration
 import os
 from dotenv import load_dotenv
 
@@ -10,7 +10,7 @@ SPIDER_MODULES = ['plimver_scraper.spiders']
 NEWSPIDER_MODULE = 'plimver_scraper.spiders'
 
 # Compliance
-ROBOTSTXT_OBEY = True  # respect robots.txt by default — important for legality and compliance
+ROBOTSTXT_OBEY = True  # respect robots.txt by default, important for legality and compliance
 
 # Anti-ban: random delays, auto-throttle
 DOWNLOAD_DELAY = 0.8  # base delay
@@ -41,7 +41,7 @@ ITEM_PIPELINES = {
 }
 
 # Zyte / Smart Proxy settings
-# The repo may contain a `.env` file (local only; do not commit keys) — `python-dotenv` will load it.
+# The repo may contain a `.env` file (local only; do not commit keys); `python-dotenv` will load it.
 # The `ZYTE_SCRAPY_CLOUD_APIKEY` is often used for Scrapy Cloud deployment; Smart Proxy may use a
 # different token (often the Smart Proxy API key). We'll build a Zyte proxy URL automatically
 # if the `ZYTE_PROXY_URL` is set or derive it from the `ZYTE_SCRAPY_CLOUD_APIKEY` for convenience.
